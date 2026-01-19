@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1920&q=80') no-repeat center center fixed;
+            background-size: cover;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .payment-card {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            width: 350px;
+            text-align: center;
+        }
+
+        h2 { color: #555; font-size: 18px; margin-bottom: 20px; font-weight: normal; }
+
+        .input-container {
+            position: relative;
+            margin-bottom: 20px;
+        }
+
+        input {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            font-size: 24px;
+            box-sizing: border-box;
+            text-align: left;
+        }
+
+        .currency {
+            position: absolute;
+            right: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 24px;
+            color: #333;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 12px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 16px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn-apple { background: #000; color: white; }
+        .btn-google { background: #fff; color: #3c4043; border: 1px solid #ddd; }
+        .btn-card { background: #0056b3; color: white; }
+        .btn-main { 
+            background: linear-gradient(to bottom, #0056b3, #003d7a); 
+            color: white; 
+            font-size: 20px;
+            margin-top: 10px;
+        }
+
+        .btn:hover { opacity: 0.8; }
+        
+        img { height: 20px; margin-right: 10px; }
+    </style>
+</head>
+<body>
+
+<div class="payment-card">
+    <h2>Введіть суму платежу</h2>
+    
+    <div class="input-container">
+        <input type="number" placeholder="0">
+        <span class="currency">₴</span>
+    </div>
+
+    <a href="https://www.privat24.ua/send/im0mx" class="btn btn-apple"> Pay</a>
+    <a href="https://www.privat24.ua/send/im0mx" class="btn btn-google">G Pay</a>
+    <a href="https://www.privat24.ua/send/im0mx" class="btn btn-card">💳 Оплатити карткою</a>
+
+    <a href="https://www.privat24.ua/send/im0mx" class="btn btn-main">Оплатити</a>
+</div>
+
+</body>
+</html>
